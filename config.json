@@ -1,0 +1,26 @@
+{
+  "_comment": "Change 'base_url' and 'model' below to switch AI providers. Note: free tiers have usage limits and may use your prompts to improve their models.",
+  "model": "gpt-4o-mini",
+  "base_url": "",
+  "temperature": 0.7,
+  "max_tokens": 1000,
+  "provider_presets": {
+    "_note": "Example values — verify before use.",
+    "openai": {
+      "base_url": "",
+      "suggested_model": "gpt-4o-mini"
+    },
+    "ollama": {
+      "base_url": "http://localhost:11434/v1",
+      "suggested_model": "llama3.2"
+    },
+    "groq": {
+      "base_url": "https://api.groq.com/openai/v1",
+      "suggested_model": "llama-3.1-8b-instant"
+    },
+    "gemini": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "suggested_model": "gemini-2.0-flash"
+    }
+  }
+}
